@@ -1,0 +1,61 @@
+@import 'tailwindcss';
+
+:root {
+  --background: #f2fffd;
+  --foreground: #f2fffd;
+  --Maincolor: rgb(23, 184, 166);
+  --Darkcolor: #09201d;
+}
+
+.dark {
+  --background: #000;
+  --foreground: #f2fffd;
+  --Maincolor: #09201d;
+  --Darkcolor: rgb(23, 184, 166);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  --color-MainColor: var(--Maincolor);
+  --color-DarkColor: var(--Darkcolor);
+}
+
+body {
+  transition: all;
+  transition-duration: 1000;
+  background-color: var(--color-DarkColor);
+  color: var(--color-foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+ /* animation start over here +============= */
+.animagtion-about{
+  animation: Move 3s infinite alternate ease-in;
+}
+
+@keyframes Move {
+  from {
+    transform:  translateY(-13px) translateX(-15px) scale(0.99);
+  }
+  to {
+    transform:  translateY(13px) translateX(15px) scale(1.05);
+  }
+}
+
+.animagtion-main{
+    animation: circle 5s infinite alternate ease-in;
+}
+
+@keyframes circle {
+  from {
+    transform:  translateY(-13px) translateX(-15px) scale(0.99);
+  }
+  to {
+    transform:  translateY(13px) translateX(15px) scale(1.05);
+  }
+}
+
